@@ -65,7 +65,7 @@ Follow these steps to set up the project locally.
 **1. Clone the Repository:**
 
 ```bash
-git clone https://github.com/yourusername/secure-pass.git
+git clone https://github.com/umarqazii/Secure-Pass.git
 cd secure-pass
 ```
 
